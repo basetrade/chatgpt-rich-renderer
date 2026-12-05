@@ -1,0 +1,150 @@
+.rich-renderer-block {
+  margin: 1em 0;
+  min-width: 0;
+}
+.rich-renderer-frame {
+  color-scheme: normal;
+}
+.rich-renderer-error {
+  color: var(--text-error);
+  white-space: pre-wrap;
+}
+
+/* Only exported notes opt into these typography rules. */
+.chatgpt-rich-clip {
+  --file-line-width: 768px;
+  --font-text: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-text-size: 16px;
+  --line-height-normal: 1.625;
+  --h1-size: 1.25em;
+  --h2-size: 1.125em;
+  --h3-size: 1.0625em;
+  --h1-weight: 600;
+  --h2-weight: 600;
+  --h3-weight: 600;
+  --p-spacing: 1rem;
+  --heading-spacing: 1.5rem;
+  --table-header-background: transparent;
+  --table-row-background-hover: transparent;
+  --table-border-width: 0px;
+  --bold-weight: 600;
+}
+.chatgpt-rich-clip .markdown-preview-sizer {
+  max-width: 768px;
+}
+.chatgpt-rich-clip .rich-renderer-block {
+  margin: 1rem 0;
+}
+.chatgpt-rich-clip table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875em;
+}
+.chatgpt-rich-clip :is(th, td) {
+  padding: 8px 0;
+  border: 0;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+.chatgpt-rich-clip tr:last-child td {
+  border-bottom: 0;
+}
+.chatgpt-rich-clip :is(h1, h2, h3) {
+  letter-spacing: normal;
+}
+/* Keep the native part of an exported note from inheriting decorative theme rules. */
+.markdown-rendered.chatgpt-rich-clip {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+  font-size: 16px !important;
+  line-height: 1.625 !important;
+  --bold-color: var(--text-normal);
+  --h1-color: var(--text-normal);
+  --h2-color: var(--text-normal);
+  --h3-color: var(--text-normal);
+}
+.markdown-rendered.chatgpt-rich-clip .inline-title,
+.markdown-rendered.chatgpt-rich-clip .metadata-container {
+  display: none;
+}
+.markdown-rendered.chatgpt-rich-clip :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--text-normal) !important;
+  font-family: inherit !important;
+  font-weight: 600 !important;
+  line-height: 1.4 !important;
+  border: 0 !important;
+  padding: 0 !important;
+  background: none !important;
+}
+.markdown-rendered.chatgpt-rich-clip h1 {
+  font-size: 20px !important;
+}
+.markdown-rendered.chatgpt-rich-clip h2 {
+  font-size: 18px !important;
+}
+.markdown-rendered.chatgpt-rich-clip h3 {
+  font-size: 17px !important;
+}
+.markdown-rendered.chatgpt-rich-clip :is(h1, h2, h3)::before,
+.markdown-rendered.chatgpt-rich-clip :is(h1, h2, h3)::after {
+  display: none !important;
+}
+.markdown-rendered.chatgpt-rich-clip strong {
+  color: inherit !important;
+  font-weight: 600 !important;
+}
+.markdown-rendered.chatgpt-rich-clip table {
+  width: 100% !important;
+  font-size: 14px !important;
+  border: 0 !important;
+}
+.markdown-rendered.chatgpt-rich-clip :is(th, td) {
+  font-size: 14px !important;
+  padding: 8px 10px 8px 0 !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--background-modifier-border) !important;
+  background: transparent !important;
+}
+.markdown-rendered.chatgpt-rich-clip table strong {
+  font-weight: 500 !important;
+}
+.markdown-rendered.chatgpt-rich-clip tr:last-child td {
+  border-bottom: 0 !important;
+}
+.markdown-rendered.chatgpt-rich-clip li::marker {
+  color: var(--text-normal) !important;
+}
+body
+  .markdown-preview-view.chatgpt-rich-clip
+  table
+  :is(thead, tbody, tr)
+  :is(th, td) {
+  border: 0 !important;
+  border-bottom: 1px solid var(--background-modifier-border) !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+body .markdown-preview-view.chatgpt-rich-clip table tr:last-child td {
+  border-bottom: 0 !important;
+}
+.markdown-rendered.chatgpt-rich-clip blockquote:first-of-type {
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  background: transparent !important;
+  border-color: var(--background-modifier-border);
+}
+
+/* DIL uses an 8px gap below headings and between a lead paragraph and a list. */
+.markdown-preview-view.chatgpt-rich-clip {
+  --p-spacing: 0.75rem;
+  --list-spacing: 0;
+}
+.markdown-preview-view.chatgpt-rich-clip :is(ol, ul) {
+  margin-block: 8px 16px;
+}
+.markdown-preview-view.chatgpt-rich-clip li > p {
+  margin-block: 0;
+}
+.markdown-preview-view.chatgpt-rich-clip .table-wrapper {
+  margin-block: 0;
+}

@@ -1,0 +1,16 @@
+{
+  "name": "chatgpt-rich-renderer",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "dompurify": "3.5.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.27.7",
+    "obsidian": "1.16.0"
+  }
+}

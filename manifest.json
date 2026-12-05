@@ -1,0 +1,9 @@
+{
+  "id": "chatgpt-rich-renderer",
+  "name": "ChatGPT Rich Renderer",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Render single-file rich-html blocks inside isolated, offline-first frames.",
+  "author": "ChatGPT Rich Clipper contributors",
+  "isDesktopOnly": false
+}
